@@ -1,0 +1,31 @@
+name: update profile
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # daily, 06:30 IST
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: rebuild open-source card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/cards.py && python scripts/update.py
+      - name: commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          git diff --cached --quiet || git commit -m "update open-source section"
+          git push
