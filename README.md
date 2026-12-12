@@ -11,7 +11,7 @@
 
 <!-- OSS:BEGIN -->
 <img src="assets/oss.svg" width="100%" alt="merged open-source pull requests"/>
-<p align="center"><sub><a href="https://github.com/pydata/xarray/pull/11999">xarray #11999</a> · <a href="https://github.com/scipy/scipy/pull/26726">SciPy #26726</a> · <a href="https://github.com/pydata/xarray/pull/11965">xarray #11965</a> · <a href="https://github.com/qutip/qutip/pull/3109">QuTiP #3109</a> · <a href="https://github.com/sympy/sympy/pull/30991">SymPy #30991</a> · <a href="https://github.com/sympy/sympy/pull/30868">SymPy #30868</a></sub></p>
+<p align="center"><sub><a href="https://github.com/scipy/scipy/pull/26792">SciPy #26792</a> · <a href="https://github.com/pydata/xarray/pull/11999">xarray #11999</a> · <a href="https://github.com/scipy/scipy/pull/26726">SciPy #26726</a> · <a href="https://github.com/pydata/xarray/pull/11965">xarray #11965</a> · <a href="https://github.com/qutip/qutip/pull/3109">QuTiP #3109</a> · <a href="https://github.com/sympy/sympy/pull/30991">SymPy #30991</a> · <a href="https://github.com/sympy/sympy/pull/30868">SymPy #30868</a></sub></p>
 <!-- OSS:END -->
 
 ### 🛠️ Tools
