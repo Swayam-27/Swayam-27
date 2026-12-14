@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Swayam Prajapati: machine learning, deep learning, reinforcement learning. CSE at Ahmedabad University, open to ML internships, Summer 2027."/>
+  <img src="assets/header.svg" width="100%" alt="Swayam Prajapati: machine learning, deep learning, reinforcement learning. CSE at Ahmedabad University, Ahmedabad, India."/>
 </p>
 
 <p align="center">
